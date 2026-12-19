@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.vscode/
+.venv/
+venv/
+highscore.json
+main_v1_backup.py
+*.zip
